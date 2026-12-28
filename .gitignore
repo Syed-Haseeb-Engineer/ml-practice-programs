@@ -1,5 +1,24 @@
-__pycache__/
 *.py[cod]
+node_modules/
+
+
+# Secrets & environment variables
+.env
+.env.*
+
+# Dependencies (covers .bin and .package-lock.json)
+node_modules/
+
+# Python / ML artifacts (if mixing Python & Node)
+__pycache__/
+*.pyc
 .ipynb_checkpoints/
+venv/
+.venv/
+
+# OS & Editor files
+.DS_Store
 .vscode/
+
+#Folders
 reference/
